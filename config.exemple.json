@@ -1,0 +1,29 @@
+{
+ "titre": "Cinq bots, une nuit",
+ "capital_fictif": 1000,
+ "cryptos_lues": 20,
+ "pause_minutes": 5,
+ "frais_par_cote_pct": 0.045,
+ "glissement_pct": 0.02,
+ "regles": {
+  "note_min": 5,
+  "etirement_max": 3.0,
+  "stop_en_amplitudes": 3.0,
+  "gain_sur_risque": 2,
+  "volume_min": 0.8,
+  "volume_24h_min": 20000000,
+  "mouvement_24h_max_pct": 12,
+  "duree_max_h": 36
+ },
+ "limites": {
+  "risque_par_trade_pct": 0.5,
+  "part_du_compte_max_pct": 30,
+  "positions_max": 4,
+  "meme_sens_max": 2,
+  "perte_24h_max_pct": 2,
+  "repos_apres_perte_h": 4
+ },
+ "relecteur": {
+  "trades_par_lecon": 20
+ }
+}
